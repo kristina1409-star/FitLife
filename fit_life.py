@@ -1,25 +1,25 @@
-#Константы для расчёта количества воды
+# Константы для расчёта количества воды
 WATER_PER_KG = 30
 WATER_L = 1000
 
-print("Добро пожаловать в Fitlife!") 
+print("Добро пожаловать в Fitlife!")
 
-user_name = input("Введите свое имя:") 
-user_name = user_name.title() 
+user_name = input("Введите свое имя:")
+user_name = user_name.title()
 
 print(f"Привет, {user_name}!")
 
-user_age = int(input("Введите свой возраст:")) 
+user_age = int(input("Введите свой возраст:"))
 
-user_weight = float(input("Введите свой вес в килограммах:")) 
+user_weight = float(input("Введите свой вес в килограммах:"))
 
 user_height = float(input("Введи свой рост (в метрах, например 1.70:"))
 
-#Рассчёт индекса массы тела
+# Рассчёт индекса массы тела
 bmi = user_weight / (user_height ** 2)
-bmi_user = round(bmi, 1) 
+bmi_user = round(bmi, 1)
 
-#Расчёт рекомендуемого количества воды в день
+# Расчёт рекомендуемого количества воды в день
 water_ml = user_weight * WATER_PER_KG
 water_l = water_ml / WATER_L
 

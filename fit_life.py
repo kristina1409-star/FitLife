@@ -9,11 +9,13 @@ user_name = user_name.title()
 
 print(f"Привет, {user_name}!")
 
-user_age = int(input("Введите свой возраст:"))
+user_age = int(input("Введите свой возраст (полных лет): "))
 
-user_weight = float(input("Введите свой вес в килограммах:"))
+user_weight = float(
+    input("Введите свой вес в килограммах: ").replace(",", "."))
 
-user_height = float(input("Введи свой рост (в метрах, например 1.70:"))
+user_height = float(
+    input("Введи свой рост (в метрах, например 1.70:").replace(",", "."))
 
 # Рассчёт индекса массы тела
 bmi = user_weight / (user_height ** 2)
